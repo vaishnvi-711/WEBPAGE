@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | SOUL EASE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #f4f8f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    /* NAVBAR */
+    header {
+      background: #4da6a6;
+      padding: 10px 0 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+    header img {
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav a:hover, nav a:focus {
+      color: #ffd54f;
+      background-color: rgba(255, 213, 79, 0.15);
+      outline: none;
+    }
+
+    /* HERO */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1588776814546-7d38be8bbf3b?auto=format&fit=crop&w=1200&q=80") no-repeat center center/cover;
+      color: #004d4d;
+      text-align: center;
+      padding: 120px 20px 100px;
+      font-weight: 500;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    }
+    .hero h1 {
+      font-size: 3.2rem;
+      margin-bottom: 15px;
+      font-family: 'Playfair Display', serif;
+      letter-spacing: 1.2px;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      margin: 0 auto;
+      font-style: italic;
+      color: #317272;
+    }
+
+    /* FEATURES */
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 50px 20px 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .feature {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      max-width: 320px;
+      padding: 30px 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .feature:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+    }
+    .feature h3 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      color: #397878;
+    }
+    .feature p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      background: #e0f0f0;
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto 80px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    .testimonials h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #4da6a6;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .testimonial-item {
+      font-style: italic;
+      margin-bottom: 30px;
+      color: #444;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      border-left: 5px solid #4da6a6;
+      padding-left: 20px;
+    }
+    .testimonial-author {
+      text-align: right;
+      font-weight: bold;
+      color: #317272;
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    
+
+    /* FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        padding: 40px 15px 60px;
+      }
+      .feature {
+        max-width: 100%;
+      }
+      .hero {
+        padding: 80px 15px 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SOUL EASE</div>
+    <img src="logo.jpg" alt="SOUL EASE logo" />
+    <nav>
+      <a href="index2.html">Home</a>
+      <a href="about2.html">About</a>
+
+      <a href="services2.html">Services</a>
+
+      
+      
+      <a href="contact2.html">Contact</a>
+<a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" role="banner" aria-label="Welcome section">
+    <h1>Welcome to SOUL EASE</h1>
+    <p>Your sanctuary for wellness, relaxation, and healing.</p>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" aria-label="Our key features and services">
+    <div class="feature">
+      <h3>Relaxation Sessions</h3>
+      <p>Experience deep relaxation techniques that calm your mind and body, helping you feel refreshed and balanced.</p>
+    </div>
+    <div class="feature">
+      <h3>Therapeutic Healing</h3>
+      <p>Holistic therapies designed to nurture your physical and mental well-being, guided by experienced practitioners.</p>
+    </div>
+    <div class="feature">
+      <h3>Personal Care</h3>
+      <p>Customized sessions tailored to your unique needs and preferences to ensure the most effective care possible.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" aria-label="Customer testimonials">
+    <h2>What Our Clients Say</h2>
+    <blockquote class="testimonial-item">
+      "The therapeutic healing sessions at SOUL EASE have transformed my outlook on self-care. The therapists are compassionate and professional."
+      <div class="testimonial-author">- A. Sharma</div>
+    </blockquote>
+    <blockquote class="testimonial-item">
+      "I always look forward to my relaxation sessions here. The ambiance and care make it a true sanctuary."
+      <div class="testimonial-author">- M. Gupta</div>
+    </blockquote>
+    <blockquote class="testimonial-item">
+      "Personalized care makes all the difference. They really listen and adapt treatments to my needs."
+      <div class="testimonial-author">- R. Mehta</div>
+    </blockquote>
+  </section>
+
+ 
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 SOUL EASE | Relax. Heal. Rejuvenate.</p>
+  </footer>
+</body>
+</html>

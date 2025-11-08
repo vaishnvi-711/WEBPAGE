@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | SOUL EASE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #f0f8f8;
+      color: #333;
+    }
+
+    /* HEADER (same as index2.html & about2.html) */
+    header {
+      background: #4da6a6;
+      padding: 10px 0 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+    header img {
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav a:hover, nav a:focus {
+      color: #ffd54f;
+      background-color: rgba(255, 213, 79, 0.15);
+      outline: none;
+    }
+
+    /* HERO */
+    .hero {
+      background: url("spa-bg.jpg") no-repeat center center/cover;
+      color: cadetblue;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* SERVICES */
+    .services {
+      padding: 50px 20px;
+      text-align: center;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .services h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #4da6a6;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .service-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .service-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .service-card h3 {
+      margin: 10px 0 8px;
+      font-size: 1.2rem;
+      color: #333;
+    }
+    .service-card p {
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 50px;
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      .services { padding: 30px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SOUL EASE</div>
+    <img src="logo.jpg" alt="SOUL EASE logo">
+    <nav>
+      <a href="index2.html">Home</a>
+      <a href="about2.html">About</a>
+      <a href="services2.html">Services</a>
+
+      
+      
+<a href="contact2.html">Contact</a>
+<a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Our Services</h1>
+    <p>Choose the perfect therapy for your body and mind</p>
+  </section>
+
+  <!-- SERVICES LIST -->
+  <section class="services">
+    <h2>Explore Our Therapies</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <img src="head.jpg" alt="Head Massage">
+        <h3>Head Massage</h3>
+        <p>A gentle head massage that promotes deep relaxation, improves circulation, and reduces stress.<br><b>₹1200 / session</b></p>
+      </div>
+      <div class="service-card">
+        <img src="padabhanga.jpg" alt="Padabhanga Massage">
+        <h3>Padabhanga Massage</h3>
+        <p>Targets deeper layers of muscles to release chronic pain and tension. Ideal for athletes.<br><b>₹1200 / session</b></p>
+      </div>
+      <div class="service-card">
+        <img src="foot.jpg" alt="Foot Massage">
+        <h3>Foot Massage</h3>
+        <p>Specialized therapy that stimulates pressure points to improve energy flow and wellbeing.<br><b>₹1000 / session</b></p>
+      </div>
+      <div class="service-card">
+        <img src="back.jpg" alt="Back Massage">
+        <h3>Back Massage</h3>
+        <p>Smooth heated stones placed on key points relieve muscle tension and promote calmness.<br><b>₹1500 / session</b></p>
+      </div>
+      <div class="service-card">
+        <img src="full.jfif" alt="Full Body Massage">
+        <h3>Full Body Massage</h3>
+        <p>A rejuvenating massage from head to toe that restores balance and relaxation.<br><b>₹1800 / session</b></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 SOUL EASE | Relax. Heal. Rejuvenate.</p>
+  </footer>
+</body>
+</html>

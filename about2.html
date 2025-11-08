@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | SOUL EASE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #f0f8f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER same as index2.html */
+    header {
+      background: #4da6a6;
+      padding: 10px 0 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+    header img {
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav a:hover, nav a:focus {
+      color: #ffd54f;
+      background-color: rgba(255, 213, 79, 0.15);
+      outline: none;
+    }
+
+    /* HERO */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1556228724-4bfc6e82d3f2?auto=format&fit=crop&w=1200&q=80") no-repeat center center/cover;
+      color: cadetblue;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 20px;
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .about img {
+      width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .about-text {
+      max-width: 500px;
+    }
+    .about-text h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 15px;
+      color: #4da6a6;
+    }
+
+    /* THERAPIST */
+    .therapist {
+      background: #f9f9f9;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .therapist img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .therapist h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+      color: #4da6a6;
+    }
+    .therapist p {
+      max-width: 600px;
+      margin: auto;
+      color: #444;
+    }
+
+    /* MISSION */
+    .mission {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+    .mission h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 20px;
+      color: #4da6a6;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+      }
+      .about img {
+        width: 100%;
+        max-width: 420px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SOUL EASE</div>
+    <img src="logo.jpg" alt="SOUL EASE logo">
+    <nav>
+      <a href="index2.html">Home</a>
+      <a href="about2.html">About</a>
+      <a href="services2.html">Services</a>
+
+      <a href="contact2.html">Contact</a>
+<a href="register.html">Register</a>
+    
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>About Us</h1>
+    <p>Discover our story and philosophy</p>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <img src="images.jpg" alt="Spa Image">
+    <div class="about-text">
+      <h2>Welcome to SOUL EASE</h2>
+      <p>At SOUL EASE, wellness isn’t just a service – it’s a way of life. We provide a calm, nurturing environment where you can reconnect with yourself and find deep relaxation. At your safe space, at your own house, in your own comfort. We provide home services for people who find discomfort outside.</p>
+    </div>
+  </section>
+
+  <!-- THERAPIST -->
+  <section class="therapist">
+    <img src="thumbnail_image.jpg" alt="Therapist">
+    <h2>Meet Our Therapist</h2>
+    <p>Hello, I’m <b>VIDYA GAIKWAD</b>, the therapist of SOUL EASE. With 7 years of experience in massage therapy and holistic healing, my goal is to help every client feel lighter, refreshed, and balanced — in both body and mind.</p>
+  </section>
+
+  <!-- MISSION -->
+  <section class="mission">
+    <h2>Our Mission</h2>
+    <p>To be your safe space of healing, relaxation, and rejuvenation. SOUL EASE, where you can be at your home comfort and relax at your own space with therapy around you. Every session is designed to release stress, promote natural healing, and restore inner peace.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 SOUL EASE | Relax. Heal. Rejuvenate.</p>
+  </footer>
+</body>
+</html>

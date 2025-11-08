@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | SOUL EASE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --brand:#4da6a6;
+      --muted:#4b6666;
+      --error:#d9534f;
+      --success:#2e8b57;
+      --bg:#f8fdfd;
+    }
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: var(--bg);
+      color: #333;
+    }
+
+    /* HEADER (same across all pages) */
+    header {
+      background: var(--brand);
+      padding: 40px 0 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+    header img {
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav a:hover, nav a:focus {
+      color: #ffd54f;
+      background-color: rgba(255, 213, 79, 0.15);
+      outline: none;
+    }
+
+    /* HERO */
+    .hero {
+      background: url("candle.jpg") no-repeat center center/cover;
+      color: cadetblue;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 1rem;
+    }
+
+    /* REGISTRATION FORM */
+    .register-section {
+      max-width: 620px;
+      margin: 40px auto;
+      background: white;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .register-section h2 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 18px;
+      color: var(--brand);
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    label {
+      font-weight: 600;
+      color: var(--muted);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"],
+    select {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      color: #333;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .field {
+      margin-bottom: 6px;
+    }
+
+    .hint {
+      font-size: 0.88rem;
+      color: #666;
+      margin-top: 4px;
+    }
+
+    .error-msg {
+      color: var(--error);
+      font-size: 0.88rem;
+      margin-top: 6px;
+      display: none;
+    }
+
+    .valid {
+      color: var(--success);
+      display: none;
+      font-size: 0.88rem;
+      margin-top: 6px;
+    }
+
+    .password-strength {
+      height: 8px;
+      border-radius: 6px;
+      background: #eee;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .password-strength > span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      transition: width 220ms ease;
+      background: linear-gradient(90deg,#ff6b6b,#ffd54f,#2ecc71);
+    }
+
+    button {
+      background-color: var(--brand);
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button[disabled]{
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .success-message {
+      text-align: center;
+      margin-top: 14px;
+      font-weight: bold;
+      color: var(--success);
+      display: none;
+    }
+
+    .proceed-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: #2e8b57;
+      padding: 10px 14px;
+      border-radius: 8px;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Small responsive tweaks */
+    @media (max-width:480px){
+      header img { width:130px;height:130px; }
+      nav a { margin: 0 8px; font-size:0.95rem; padding:4px 8px; }
+      .hero { padding:60px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SOUL EASE</div>
+    <img src="logo.jpg" alt="SOUL EASE logo">
+    <nav>
+      <a href="index2.html">Home</a>
+      <a href="about2.html">About</a>
+      <a href="services2.html">Services</a>
+      <a href="contact2.html">Contact</a>
+      <a href="register2.html">Register</a>
+     
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Register Yourself</h1>
+    <p>Join SOUL EASE and begin your relaxation journey</p>
+  </section>
+
+  <!-- REGISTRATION FORM -->
+  <section class="register-section" aria-labelledby="reg-heading">
+    <h2 id="reg-heading">Create Your Account</h2>
+
+    <form id="registerForm" novalidate>
+      <div>
+        <label for="fullname">Full Name</label>
+        <input id="fullname" name="fullname" type="text" placeholder="e.g. Vaishnavi Gaikwad" required />
+        <div class="hint">Enter your first and last name.</div>
+        <div class="error-msg" id="fullnameError">Please enter your full name (at least 2 characters).</div>
+        <div class="valid" id="fullnameValid">Looks good ✓</div>
+      </div>
+
+      <div>
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        <div class="hint">We'll send booking confirmations here.</div>
+        <div class="error-msg" id="emailError">Please enter a valid email address.</div>
+        <div class="valid" id="emailValid">Valid email ✓</div>
+      </div>
+
+      <div>
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="10 digits, e.g. 8888632917" required inputmode="numeric" />
+        <div class="hint">Only digits, 10 characters required (India format).</div>
+        <div class="error-msg" id="phoneError">Enter a 10-digit phone number (numbers only).</div>
+        <div class="valid" id="phoneValid">Valid phone ✓</div>
+      </div>
+
+      <div>
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+          <option value="" disabled selected>Select gender</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Other</option>
+        </select>
+        <div class="error-msg" id="genderError">Please select your gender.</div>
+        <div class="valid" id="genderValid">Selected ✓</div>
+      </div>
+
+      <div>
+        <label for="password">Create Password</label>
+        <input id="password" name="password" type="password" placeholder="At least 8 characters, includes letters & numbers" required />
+        <div class="password-strength" aria-hidden="true"><span id="pwBar"></span></div>
+        <div class="hint">Use 8+ characters, mix letters and numbers. Avoid easy words.</div>
+        <div class="error-msg" id="passwordError">Password must be 8+ characters and include letters and numbers.</div>
+        <div class="valid" id="passwordValid">Strong password ✓</div>
+      </div>
+
+      <button id="submitBtn" type="submit" disabled>Register</button>
+    </form>
+
+    <p class="success-message" id="successMessage" role="status" aria-live="polite">
+      Registration successful! You can now proceed to booking.
+      <br />
+      <a class="proceed-btn" id="proceedBtn" href="booking2.html">Proceed to Booking</a>
+    </p>
+  </section>
+
+  <script>
+    // --- Elements ---
+    const form = document.getElementById('registerForm');
+    const submitBtn = document.getElementById('submitBtn');
+
+    const fullname = document.getElementById('fullname');
+    const email = document.getElementById('email');
+    const phone = document.getElementById('phone');
+    const gender = document.getElementById('gender');
+    const password = document.getElementById('password');
+
+    const fullnameError = document.getElementById('fullnameError');
+    const emailError = document.getElementById('emailError');
+    const phoneError = document.getElementById('phoneError');
+    const genderError = document.getElementById('genderError');
+    const passwordError = document.getElementById('passwordError');
+
+    const fullnameValid = document.getElementById('fullnameValid');
+    const emailValid = document.getElementById('emailValid');
+    const phoneValid = document.getElementById('phoneValid');
+    const genderValid = document.getElementById('genderValid');
+    const passwordValid = document.getElementById('passwordValid');
+
+    const successMessage = document.getElementById('successMessage');
+    const pwBar = document.getElementById('pwBar');
+
+    // --- Validation helpers ---
+    function isNameValid(name){
+      return typeof name === 'string' && name.trim().length >= 2;
+    }
+
+    function isEmailValid(emailVal){
+      // simple but robust-ish regex
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      return re.test(emailVal);
+    }
+
+    function isPhoneValid(ph){
+      const re = /^\d{10}$/;
+      return re.test(ph);
+    }
+
+    function isPasswordValid(pw){
+      // min 8 chars, at least one letter and one number
+      return pw.length >= 8 && /[A-Za-z]/.test(pw) && /\d/.test(pw);
+    }
+
+    function updateFieldState(inputEl, isValid, errorEl, validEl){
+      if(isValid){
+        errorEl.style.display = 'none';
+        validEl.style.display = 'block';
+      } else {
+        errorEl.style.display = 'block';
+        validEl.style.display = 'none';
+      }
+    }
+
+    function checkAllValid(){
+      const allValid = isNameValid(fullname.value)
+        && isEmailValid(email.value)
+        && isPhoneValid(phone.value)
+        && gender.value !== ''
+        && isPasswordValid(password.value);
+      submitBtn.disabled = !allValid;
+      return allValid;
+    }
+
+    // --- Password strength bar ---
+    function updatePasswordBar(pw){
+      let score = 0;
+      if(pw.length >= 8) score += 1;
+      if(/[A-Z]/.test(pw)) score += 1;
+      if(/[0-9]/.test(pw)) score += 1;
+      if(/[^A-Za-z0-9]/.test(pw)) score += 1;
+
+      const percent = (score / 4) * 100;
+      pwBar.style.width = percent + '%';
+      // change gradient position by width (colors are handled in CSS gradient)
+    }
+
+    // --- Event listeners for realtime validation ---
+    fullname.addEventListener('input', () => {
+      const valid = isNameValid(fullname.value);
+      updateFieldState(fullname, valid, fullnameError, fullnameValid);
+      checkAllValid();
+    });
+
+    email.addEventListener('input', () => {
+      const valid = isEmailValid(email.value);
+      updateFieldState(email, valid, emailError, emailValid);
+      checkAllValid();
+    });
+
+    phone.addEventListener('input', () => {
+      // restrict non-digits for nicer UX
+      phone.value = phone.value.replace(/[^\d]/g, '').slice(0,10);
+      const valid = isPhoneValid(phone.value);
+      updateFieldState(phone, valid, phoneError, phoneValid);
+      checkAllValid();
+    });
+
+    gender.addEventListener('change', () => {
+      const valid = gender.value !== '';
+      updateFieldState(gender, valid, genderError, genderValid);
+      checkAllValid();
+    });
+
+    password.addEventListener('input', () => {
+      const pw = password.value;
+      updatePasswordBar(pw);
+      const valid = isPasswordValid(pw);
+      updateFieldState(password, valid, passwordError, passwordValid);
+      checkAllValid();
+    });
+
+    // show errors on blur as well (so ma'am sees them if field left)
+    [fullname, email, phone, password].forEach(el => {
+      el.addEventListener('blur', () => {
+        checkAllValid();
+      });
+    });
+
+    // --- Submit handler ---
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // final validation check
+      if(!checkAllValid()){
+        // ensure errors are visible
+        fullnameError.style.display = isNameValid(fullname.value) ? 'none' : 'block';
+        emailError.style.display = isEmailValid(email.value) ? 'none' : 'block';
+        phoneError.style.display = isPhoneValid(phone.value) ? 'none' : 'block';
+        genderError.style.display = (gender.value !== '') ? 'none' : 'block';
+        passwordError.style.display = isPasswordValid(password.value) ? 'none' : 'block';
+        return;
+      }
+
+      // If valid, show success message and do NOT auto-redirect so your ma'am can inspect
+      successMessage.style.display = 'block';
+      // Optional: store user in localStorage so booking page can show name (non-sensitive demo only)
+      const user = {
+        name: fullname.value.trim(),
+        email: email.value.trim(),
+        phone: phone.value.trim()
+      };
+      try {
+        localStorage.setItem('soulease_user_demo', JSON.stringify(user));
+      } catch (err) {
+        // ignore localStorage errors silently
+      }
+
+      // keep form visible but disable submit to prevent double registration
+      submitBtn.disabled = true;
+    });
+
+    // --- Optional: prefill fields for demo/testing (comment out in final) ---
+    // Uncomment these lines if you want your ma'am to see valid values quickly:
+    /*
+    fullname.value = "Vaishnavi Gaikwad";
+    email.value = "vaishnavi@example.com";
+    phone.value = "8888632917";
+    gender.value = "Female";
+    password.value = "Vaishnavi123";
+    // Trigger input events to update UI
+    fullname.dispatchEvent(new Event('input'));
+    email.dispatchEvent(new Event('input'));
+    phone.dispatchEvent(new Event('input'));
+    gender.dispatchEvent(new Event('change'));
+    password.dispatchEvent(new Event('input'));
+    */
+
+    // --- For the booking page: it can read localStorage 'soulease_user_demo' and show name/email in confirmation ---
+  </script>
+</body>
+</html>

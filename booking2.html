@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Your Therapy | SOUL EASE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #f8fdfd;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #4da6a6;
+      padding: 10px 0 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+    header img {
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav a:hover, nav a:focus {
+      color: #ffd54f;
+      background-color: rgba(255, 213, 79, 0.15);
+      outline: none;
+    }
+
+    /* MAIN FORM CARD */
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    main h2 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      color: #4da6a6;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    label {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #4da6a6;
+    }
+    select, input[type="datetime-local"] {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      color: #333;
+    }
+    button {
+      background-color: #4da6a6;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #367373;
+    }
+    .confirmation {
+      text-align: center;
+      margin-top: 20px;
+      font-weight: bold;
+      color: green;
+      display: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      nav a { margin: 0 10px; font-size: 1rem; }
+      header img { width: 140px; height: 140px; }
+      main { padding: 30px 20px; margin: 30px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SOUL EASE</div>
+    <img src="logo.jpg" alt="SOUL EASE logo">
+    <nav>
+      <a href="index2.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="booking2.html">Book Therapy</a>
+
+    </nav>
+  </header>
+
+  <!-- MAIN BOOKING FORM -->
+  <main>
+    <h2>Book Your Massage Therapy</h2>
+    <form id="bookingForm">
+      <label for="therapy">Select Therapy:</label>
+      <select id="therapy" name="therapy" required>
+        <option value="" disabled selected>Choose your therapy</option>
+        <option value="Head Massage">Head Massage</option>
+        <option value="Padabhanga Massage">Padabhanga Massage</option>
+        <option value="Foot Massage">Foot Massage</option>
+        <option value="Back Massage">Back Massage</option>
+        <option value="Full Body Massage">Full Body Massage</option>
+      </select>
+
+      <label for="datetime">Choose Date & Time:</label>
+      <input type="datetime-local" id="datetime" name="datetime" required min="" />
+
+      <button type="submit">Book Now</button>
+    </form>
+    <p class="confirmation" id="confirmationMessage"></p>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 SOUL EASE | Relax. Heal. Rejuvenate.</p>
+  </footer>
+
+  <script>
+    const datetimeInput = document.getElementById('datetime');
+    datetimeInput.min = new Date().toISOString().slice(0,16);
+
+    const form = document.getElementById('bookingForm');
+    const confirmationMessage = document.getElementById('confirmationMessage');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const therapy = form.therapy.value;
+      const datetime = form.datetime.value;
+
+      confirmationMessage.style.display = 'block';
+      confirmationMessage.textContent = Thank you! Your ${therapy} is booked for ${new Date(datetime).toLocaleString()}. Our therapist will visit you at your home.;
+
+      form.reset();
+    });
+  </script>
+</body>
+</html>
